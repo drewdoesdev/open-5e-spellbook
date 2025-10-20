@@ -1,6 +1,6 @@
 # React Vite Boilerplate
 
-A production-ready React boilerplate following Bulletproof React architecture standards with Vite and SCSS modules.
+A production-ready React boilerplate (built with v0) following Bulletproof React architecture standards with Vite and SCSS modules (mostly; this project isn't about pitch perfect SCSS module and Vite best practices so there might be some human tweaking needed here).
 
 ## Features
 

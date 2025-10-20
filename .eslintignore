@@ -1,0 +1,26 @@
+# Build outputs
+dist
+build
+.next
+out
+
+# Dependencies
+node_modules
+
+# Config files
+*.config.js
+*.config.ts
+vite.config.ts
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+
+# Misc
+coverage
+.DS_Store
